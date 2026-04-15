@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cyber Battle</title>
+    <link rel="stylesheet" href="dino.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <div id="menu" class="screen">
+        <h1>CYBER BATTLE</h1>
+        <p id="coinsDisplay">Coins: 0</p>
+        <button id="playBtn">Tap to Play</button>
+    </div>
+
+    <!-- LEVEL -->
+    <div id="level" class="screen hidden">
+        <h2>Select Difficulty</h2>
+        <button class="levelBtn" data-level="easy">Easy</button>
+        <button class="levelBtn" data-level="medium">Medium</button>
+        <button class="levelBtn" data-level="hard">Hard</button>
+        <button class="levelBtn" data-level="impossible">Impossible</button>
+    </div>
+
+    <!-- GAME OVER -->
+    <div id="gameOverScreen" class="screen hidden">
+        <h2>Game Over</h2>
+        <button id="restartBtn">Continue</button>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
